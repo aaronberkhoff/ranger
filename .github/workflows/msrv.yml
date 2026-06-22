@@ -17,11 +17,11 @@ jobs:
         runs-on: ubuntu-latest
         timeout-minutes: 30
         steps:
-            - uses: actions/checkout@v6
+            - uses: actions/checkout@v7
 
             - name: Install MSRV toolchain
               # dtolnay/rust-toolchain accepts a version string as the @-ref.
-              uses: dtolnay/rust-toolchain@1.75.0
+              uses: dtolnay/rust-toolchain@1.100.0
 
             - name: Cache dependencies
               uses: Swatinem/rust-cache@v2
