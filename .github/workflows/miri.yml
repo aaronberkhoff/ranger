@@ -23,7 +23,7 @@ jobs:
         # Miri is significantly slower than a native build.
         timeout-minutes: 60
         steps:
-            - uses: actions/checkout@v6
+            - uses: actions/checkout@v7
 
             - name: Install nightly Rust with Miri
               uses: dtolnay/rust-toolchain@nightly
